@@ -1,0 +1,17 @@
+body {
+    font-family: "Times New Roman", serif;
+    background-color: #f5f5f5;
+}
+
+h2 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.container {
+    max-width: 900px;
+}
